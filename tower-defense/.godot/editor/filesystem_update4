@@ -1,0 +1,10 @@
+res://Cena1.tscn
+res://enemie A.tscn
+res://RedBulletTower.tscn
+res://RedBullet.tscn
+res://Stage1.tscn
+res://red_bullet.gd
+res://red_bullet_tower.gd
+res://Main.tscn
+res://path_spawner.gd
+res://enemie A.gd

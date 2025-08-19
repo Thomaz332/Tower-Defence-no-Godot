@@ -1,0 +1,44 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1750714832
+Cena1.tscn::PackedScene::8101263026816217082::1750714832::0::1::::<><><>0<>0<><>::uid://c5e2r4rp1ccqr::::res://Assets/Environment/Tilesets/terrainTiles_default.png<>uid://tyvifs5ku4cu::::res://path_spawner.gd<>uid://bfvfhtx63nqgl::::res://RedBulletTower.tscn
+character_body_2d.gd::GDScript/GDScript::3095322732712042305::1750328099::0::1::::<>CharacterBody2D<><>0<>0<><>::
+enemie A.gd::GDScript/GDScript::3255940424850337649::1750498306::0::1::::<>Node2D<><>0<>0<><>::
+enemie A.tscn::PackedScene::6036235434387210332::1750714832::0::1::::<><><>0<>0<><>::uid://bmng4l0hrm1wn::::res://enemie A.gd<>uid://choks1xjody3y::::res://Assets/Enemies/piratebigas.png
+export_presets.cfg::TextFile/TextFile::-1::1750325781::0::1::::<><><>0<>0<><>::
+icon.svg::CompressedTexture2D/CompressedTexture2D::5683321864778412585::1750324661::1750324710::1::::<><><>0<>0<>4ece0dfebe3fedaaa67f1e0f5e9589ea<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+path_spawner.gd::GDScript/GDScript::1384422730219860812::1750496487::0::1::::<>Node2D<><>0<>0<><>::
+RedBullet.tscn::PackedScene::4367331875165980561::1750714832::0::1::::<><><>0<>0<><>::uid://d14app8gcv5no::::res://Assets/Towers/towerDefense_tile251.png<>uid://6qqj2sy5ocb3::::res://red_bullet.gd
+RedBulletTower.tscn::PackedScene::2781033955160284383::1750714832::0::1::::<><><>0<>0<><>::uid://ig1c7gb5lfev::::res://red_bullet_tower.gd<>uid://c7slx1nq37wcv::::res://Assets/Towers/towerDefense_tile250.png
+red_bullet.gd::GDScript::2209873187941394070::1750712377::0::1::::<>CharacterBody2D<><>0<>0<><>::
+red_bullet_tower.gd::GDScript::575480919130350473::1750714702::0::1::::<>StaticBody2D<><>0<>0<><>::
+Stage1.tscn::PackedScene::1023536324850121825::1750714832::0::1::::<><><>0<>0<><>::uid://bmng4l0hrm1wn::::res://enemie A.gd<>uid://cr886esv8aowi::::res://enemie A.tscn
+::res://Assets/::1750326345
+::res://Assets/Enemies/::1750693364
+piratebigas.png::CompressedTexture2D/CompressedTexture2D::5293705277192597896::1750498909::1750498920::1::::<><><>0<>0<>2cdc97853fbe5d5fd590d300b1639feb<>res://.godot/imported/piratebigas.png-61f9fc7362302857fe2b3efe5628eac8.ctex::
+towerDefense_tile245.png::CompressedTexture2D/CompressedTexture2D::1046606873130279397::1469805972::1750499132::1::::<><><>0<>0<>16413c8a32929392f49f0fa4429c4212<>res://.godot/imported/towerDefense_tile245.png-eac6838667fbb5a5a7a8c3a767fb2f05.ctex::
+towerDefense_tile246.png::CompressedTexture2D/CompressedTexture2D::1358316532303284505::1469805972::1750499135::1::::<><><>0<>0<>a8d857bf1ebe1ea4d552aafdbcbffe42<>res://.godot/imported/towerDefense_tile246.png-0d1626c976c439b6178550231ea14f02.ctex::
+towerDefense_tile247.png::CompressedTexture2D/CompressedTexture2D::7900912451358539717::1469805972::1750499136::1::::<><><>0<>0<>ac1119603ed84a99a87786825001c02a<>res://.godot/imported/towerDefense_tile247.png-8fe7e8d8273ca2986e3814023702bb07.ctex::
+towerDefense_tile248.png::CompressedTexture2D/CompressedTexture2D::7066328352387586986::1469805972::1750499138::1::::<><><>0<>0<>23965fa07c4969aca8ec12ae9aa75f8c<>res://.godot/imported/towerDefense_tile248.png-9dd0b39ce34e2a303bc8e4850a2b619a.ctex::
+::res://Assets/Environment/::1750328083
+::res://Assets/Environment/Props/::1750433170
+crateMetal.png::CompressedTexture2D/CompressedTexture2D::842900588691265931::1509628285::1750433170::1::::<><><>0<>0<>686ee9970b33c84ed40fbc4d7b198c34<>res://.godot/imported/crateMetal.png-df877b87d5c1914ea78efc89a4ed69ec.ctex::
+crateWood.png::CompressedTexture2D/CompressedTexture2D::6331566385054501842::1509628286::1750433170::1::::<><><>0<>0<>7105530c1eb4c5693b9a9f9302c47b2e<>res://.godot/imported/crateWood.png-e6229a970ff4d031384952df9343b81f.ctex::
+treeBrown_large.png::CompressedTexture2D/CompressedTexture2D::6472183256090941247::1509628314::1750433170::1::::<><><>0<>0<>3d53a5fa07e7840e66bd6ec0fc74fd4e<>res://.godot/imported/treeBrown_large.png-a661d987f95e71d1c58cefc1059ae20f.ctex::
+treeGreen_large.png::CompressedTexture2D/CompressedTexture2D::2958336760320733318::1509628315::1750433170::1::::<><><>0<>0<>dc5980340b201d7d904a36027fd0d8af<>res://.godot/imported/treeGreen_large.png-7743d5ba72b4bc6da8dea55fa475a8fa.ctex::
+::res://Assets/Environment/Tilesets/::1750494085
+terrainTiles_default.png::CompressedTexture2D/CompressedTexture2D::6888435454999677321::1750434325::1750328093::1::::<><><>0<>0<>8d4ae645b7fe5b5fe0274dde7a31fca0<>res://.godot/imported/terrainTiles_default.png-aeb46ac9d9910eae673b5eda18788f4b.ctex::
+towerDefense_tile245.png::CompressedTexture2D/CompressedTexture2D::7898533612582898173::1750494085::1750494057::1::::<><><>0<>0<>32183eceb3c60f1794db54395893cee2<>res://.godot/imported/towerDefense_tile245.png-3c5bed0e509384f4a2148d242b2ec55c.ctex::
+::res://Assets/Icons/::1750326332
+::res://Assets/Towers/::1750707499
+towerDefense_tile250.png::CompressedTexture2D/CompressedTexture2D::7056753510011786673::1469805974::1750706875::1::::<><><>0<>0<>3e35815d202cefb8e679d81a6f715b26<>res://.godot/imported/towerDefense_tile250.png-68ed6b4ef6a21b0d9877cf13fc7d88c1.ctex::
+towerDefense_tile251.png::CompressedTexture2D/CompressedTexture2D::9044066566549395720::1469805974::1750707499::1::::<><><>0<>0<>8f7d28e544934e30c184ee1258cbebbc<>res://.godot/imported/towerDefense_tile251.png-4fc9b757839ec376a12051840703cdaa.ctex::
+::res://Assets/UI/::1750326318
+::res://Resources/::1750326416
+::res://Resources/Fonts/::1750326402
+::res://Resources/Themes/::1750326408
+::res://Resources/Tilesets/::1750326416
+::res://Scenes/::1750326503
+::res://Scenes/MainScenes/::1750326474
+::res://Scenes/Maps/::1750326478
+::res://Scenes/SupportScenes/::1750326492
+::res://Scenes/UiScenes/::1750326503

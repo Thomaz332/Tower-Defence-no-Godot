@@ -1,0 +1,35 @@
+[gd_scene load_steps=5 format=3 uid="uid://bfvfhtx63nqgl"]
+
+[ext_resource type="Script" uid="uid://ig1c7gb5lfev" path="res://red_bullet_tower.gd" id="1_dv1h7"]
+[ext_resource type="Texture2D" uid="uid://c7slx1nq37wcv" path="res://Assets/Towers/towerDefense_tile250.png" id="2_huvhw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h6dkn"]
+size = Vector2(113, 86)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_t66m7"]
+radius = 448.0
+
+[node name="RedBulletTower" type="StaticBody2D"]
+position = Vector2(0, -1)
+script = ExtResource("1_dv1h7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_h6dkn")
+
+[node name="Aim" type="Marker2D" parent="."]
+position = Vector2(57, 1)
+
+[node name="TowerDefenseTile250" type="Sprite2D" parent="."]
+rotation = 1.5708
+scale = Vector2(2, 2)
+texture = ExtResource("2_huvhw")
+
+[node name="Tower" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Tower"]
+shape = SubResource("CircleShape2D_t66m7")
+
+[node name="BulletContainer" type="Node" parent="."]
+
+[connection signal="body_entered" from="Tower" to="." method="_on_tower_body_entered"]
+[connection signal="body_exited" from="Tower" to="." method="_on_tower_body_exited"]

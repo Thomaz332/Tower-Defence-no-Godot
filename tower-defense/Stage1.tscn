@@ -1,0 +1,25 @@
+[gd_scene load_steps=4 format=3 uid="uid://ot2q10s3wwp2"]
+
+[ext_resource type="Script" uid="uid://bmng4l0hrm1wn" path="res://enemie A.gd" id="1_fkv8g"]
+[ext_resource type="PackedScene" uid="uid://cr886esv8aowi" path="res://enemie A.tscn" id="2_hp1su"]
+
+[sub_resource type="Curve2D" id="Curve2D_qasgr"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, -655, 1729, 0, 0, 0, 0, -656.996, 811.454, 0, 0, 0, 0, -17.0839, 808.945, 0, 0, 0, 0, -8.09918, 1454.66, 0, 0, 0, 0, 630.815, 1454.66, 0, 0, 0, 0, 626.821, 808.108, 0, 0, 0, 0, 1112.99, 807.272)
+}
+point_count = 7
+
+[node name="Path2D" type="Path2D"]
+position = Vector2(655.113, -984.158)
+scale = Vector2(1.0017, 1.19558)
+curve = SubResource("Curve2D_qasgr")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="."]
+position = Vector2(-655, 1729)
+rotation = -1.57297
+script = ExtResource("1_fkv8g")
+
+[node name="Enemie A" parent="PathFollow2D" instance=ExtResource("2_hp1su")]
+position = Vector2(6.69104, 0.0150757)
+rotation = 1.57297
+scale = Vector2(0.1, 0.1)

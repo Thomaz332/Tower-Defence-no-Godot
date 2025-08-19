@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://cr886esv8aowi"]
+
+[ext_resource type="Script" uid="uid://bmng4l0hrm1wn" path="res://enemie A.gd" id="1_frfon"]
+[ext_resource type="Texture2D" uid="uid://choks1xjody3y" path="res://Assets/Enemies/piratebigas.png" id="2_b7xya"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_frfon"]
+size = Vector2(390, 350)
+
+[node name="Enemie A" type="CharacterBody2D"]
+position = Vector2(0, -1)
+scale = Vector2(0.1, 0.1)
+script = ExtResource("1_frfon")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(3.05176e-05, -3.05176e-05)
+scale = Vector2(1, 1)
+shape = SubResource("RectangleShape2D_frfon")
+
+[node name="piratebigas" type="Sprite2D" parent="."]
+position = Vector2(0.00012207, 0)
+scale = Vector2(2, 2)
+texture = ExtResource("2_b7xya")
